@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h2>Chatbot</h2>
+
+    <label for="botStylePreset">Personality Preset</label>
+    <select id="botStylePreset">
+      <option value="">Choose a preset…</option>
+      <option value="rude">Rude</option>
+      <option value="pirate">Pirate</option>
+      <option value="gremlin">Chaotic Gremlin</option>
+      <option value="passive">Passive-Aggressive</option>
+      <option value="formal">Formal Butler</option>
+    </select>
+
+    <label for="botStyleCustom">Custom Personality</label>
+    <textarea
+      id="botStyleCustom"
+      placeholder="Or type your own personality…"
+      rows="2"
+    ></textarea>
+
+    <div id="chat"></div>
+
+    <input id="userInput" placeholder="Type your message…" />
+
+    <button id="sendBtn">Send</button>
+
+    <script src="index.js"></script>
+  </body>
+</html>
